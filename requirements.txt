@@ -1,0 +1,4 @@
+aws-sdk-bedrock-runtime
+smithy-aws-core
+pyaudio
+boto3
